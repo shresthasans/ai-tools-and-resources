@@ -3139,5 +3139,75 @@
       "Run npx --yes img2threejs@latest install",
       "Restart your agent and ask it to reconstruct an image"
     ]
+  },
+  "last30days-skill": {
+    "whatItIs": "A skill that lets your AI agent research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket and more, focused on the last 30 days.",
+    "whyHelpful": "Gets you a fresh, multi-source read on what people are saying right now, without checking each site yourself.",
+    "installNeeded": true,
+    "install": [
+      "Follow the repo README to add the skill to Claude Code",
+      "Add any API keys the README lists for the sources you want",
+      "Ask your agent to research a topic"
+    ]
+  },
+  "openmotion": {
+    "whatItIs": "An open-source video studio where AI agents turn a reference video into editable motion graphics using your brand kit.",
+    "whyHelpful": "A free alternative to paid motion-graphics tools, with exports sized for YouTube, Shorts, Reels and TikTok.",
+    "installNeeded": true,
+    "install": [
+      "Clone the repo",
+      "Follow the README to install dependencies and start the studio",
+      "Connect your agent (Claude Code, Codex, etc.) and add a reference video"
+    ]
+  },
+  "cutout-app": {
+    "whatItIs": "A free desktop app that removes the background from images using AI, entirely offline.",
+    "whyHelpful": "Private background removal with no uploads, no subscription and no sign-up.",
+    "installNeeded": true,
+    "install": [
+      "Download the installer for Windows, macOS or Linux from the repo's releases page",
+      "Open the app and drop in an image",
+      "Export the cutout"
+    ]
+  },
+  "impeccable": {
+    "whatItIs": "A set of commands and design guidance that teaches your coding agent proper design vocabulary, with commands to polish, critique and audit UI.",
+    "whyHelpful": "Helps your agent produce cleaner, more deliberate interfaces and catches generic AI-looking design before it ships.",
+    "installNeeded": true,
+    "install": [
+      "See impeccable.style or the repo README for the install command for your agent",
+      "Restart your agent",
+      "Use commands like polish, critique or audit on your UI"
+    ]
+  },
+  "blocky": {
+    "whatItIs": "A small DNS server for your home or office network that blocks ads and trackers for every device.",
+    "whyHelpful": "Network-wide ad blocking and DNS control without installing anything on each device.",
+    "installNeeded": true,
+    "install": [
+      "Run it with Docker or download the binary from the releases page",
+      "Write a short config file listing upstream DNS servers and block lists",
+      "Point your router or devices at it for DNS"
+    ]
+  },
+  "Home Assistant": {
+    "whatItIs": "Open-source smart-home software that runs locally and connects thousands of devices and services.",
+    "whyHelpful": "Control and automate your home from one place, keeping your data on your own hardware.",
+    "installNeeded": true,
+    "install": [
+      "Pick an install method at home-assistant.io (Home Assistant OS, Container, etc.)",
+      "Open the web interface and finish onboarding",
+      "Add your devices and build automations"
+    ]
+  },
+  "zlib": {
+    "whatItIs": "A terminal app for searching and downloading e-books from Z-Library, with options to send them to a Kindle or WeRead and to work with AI agents.",
+    "whyHelpful": "Find and fetch books without opening a browser, and let Claude Code or Codex do it for you.",
+    "installNeeded": true,
+    "install": [
+      "Install with brew install heartleo/tap/zlib-cli (or use the install script from the repo)",
+      "Log in with your Z-Library account as the README describes",
+      "Run zlib to search, or add the agent plugin to Claude Code"
+    ]
   }
 }

@@ -156,6 +156,9 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[claudemy](https://github.com/assafkip/claudemy)**
   Open-source alternative to Udemy and Coursera: give Claude a topic and it researches the web and builds a course of 2-minute audio lessons with cited sources.
 
+- **[last30days-skill](https://github.com/mvanhorn/last30days-skill)**
+  AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket and 15+ other sources — a social search engine for the last 30 days.
+
 ---
 
 ## Learning & Resources
@@ -573,6 +576,12 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[img2threejs](https://github.com/img2threejs/img2threejs)**
   Agent skill that rebuilds the object in a reference image as a code-only, procedural, animation-ready Three.js model. Token-efficient image-to-3D.
 
+- **[openmotion](https://github.com/nexu-io/openmotion)**
+  Open-source Claude Motion and CapCut alternative. Turns a reference video into editable motion graphics with your brand kit; exports MP4s for YouTube, Shorts, Reels and TikTok. 300+ Motion.md guides, works with 22 agents including Claude Code and Codex.
+
+- **[cutout-app](https://github.com/gserect-gif/cutout-app)**
+  Free, open-source AI background remover. Offline and private; available for Windows, macOS and Linux.
+
 ---
 
 ## Design Tools
@@ -763,6 +772,9 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[Leadership Folios](https://www.leadershipfolios.com/)**
   33 annotated portfolios from design managers, directors, VPs and founders — what each shows and why it works.
 
+- **[impeccable](https://github.com/pbakaus/impeccable)**
+  Design vocabulary for your coding agent — steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+
 ---
 
 ## Development Tools
@@ -856,6 +868,9 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 
 - **[Puter: everything](https://github.com/HeyPuter/everything)**
   Open-sourcing and rebuilding the world's software from scratch.
+
+- **[zlib](https://github.com/heartleo/zlib)**
+  Command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with Claude Code and Codex through agent plugins.
 
 ---
 
@@ -1096,6 +1111,12 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 
 - **[delphitools](https://delphi.tools/)**
   Collection of small browser tools. No logins, no data collection — everything runs locally.
+
+- **[blocky](https://github.com/0xERR0R/blocky)**
+  Fast, lightweight DNS proxy and ad-blocker for your local network, with many features.
+
+- **[Home Assistant](https://github.com/home-assistant/core)**
+  Open-source home automation that puts local control and privacy first.
 
 ---
 

@@ -989,6 +989,27 @@ window.RESOURCE_DATA = {
               "Ask Claude to build a course on a topic"
             ]
           }
+        },
+        {
+          "name": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket and 15+ other sources — a social search engine for the last 30 days.",
+          "tags": [
+            "Agent",
+            "Free",
+            "Open Source",
+            "Skill"
+          ],
+          "details": {
+            "whatItIs": "A skill that lets your AI agent research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket and more, focused on the last 30 days.",
+            "whyHelpful": "Gets you a fresh, multi-source read on what people are saying right now, without checking each site yourself.",
+            "installNeeded": true,
+            "install": [
+              "Follow the repo README to add the skill to Claude Code",
+              "Add any API keys the README lists for the sources you want",
+              "Ask your agent to research a topic"
+            ]
+          }
         }
       ]
     },
@@ -3391,6 +3412,49 @@ window.RESOURCE_DATA = {
               "Restart your agent and ask it to reconstruct an image"
             ]
           }
+        },
+        {
+          "name": "openmotion",
+          "url": "https://github.com/nexu-io/openmotion",
+          "desc": "Open-source Claude Motion and CapCut alternative. Turns a reference video into editable motion graphics with your brand kit; exports MP4s for YouTube, Shorts, Reels and TikTok. 300+ Motion.md guides, works with 22 agents including Claude Code and Codex.",
+          "tags": [
+            "Agent",
+            "Claude Code",
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "An open-source video studio where AI agents turn a reference video into editable motion graphics using your brand kit.",
+            "whyHelpful": "A free alternative to paid motion-graphics tools, with exports sized for YouTube, Shorts, Reels and TikTok.",
+            "installNeeded": true,
+            "install": [
+              "Clone the repo",
+              "Follow the README to install dependencies and start the studio",
+              "Connect your agent (Claude Code, Codex, etc.) and add a reference video"
+            ]
+          }
+        },
+        {
+          "name": "cutout-app",
+          "url": "https://github.com/gserect-gif/cutout-app",
+          "desc": "Free, open-source AI background remover. Offline and private; available for Windows, macOS and Linux.",
+          "tags": [
+            "Free",
+            "Linux",
+            "Mac",
+            "Open Source",
+            "Windows"
+          ],
+          "details": {
+            "whatItIs": "A free desktop app that removes the background from images using AI, entirely offline.",
+            "whyHelpful": "Private background removal with no uploads, no subscription and no sign-up.",
+            "installNeeded": true,
+            "install": [
+              "Download the installer for Windows, macOS or Linux from the repo's releases page",
+              "Open the app and drop in an image",
+              "Export the cutout"
+            ]
+          }
         }
       ]
     },
@@ -4410,6 +4474,26 @@ window.RESOURCE_DATA = {
             "installNeeded": false,
             "install": []
           }
+        },
+        {
+          "name": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "desc": "Design vocabulary for your coding agent — steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "tags": [
+            "Agent",
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A set of commands and design guidance that teaches your coding agent proper design vocabulary, with commands to polish, critique and audit UI.",
+            "whyHelpful": "Helps your agent produce cleaner, more deliberate interfaces and catches generic AI-looking design before it ships.",
+            "installNeeded": true,
+            "install": [
+              "See impeccable.style or the repo README for the install command for your agent",
+              "Restart your agent",
+              "Use commands like polish, critique or audit on your UI"
+            ]
+          }
         }
       ]
     },
@@ -4961,6 +5045,28 @@ window.RESOURCE_DATA = {
             "whyHelpful": "A place to explore and contribute to open replacements.",
             "installNeeded": false,
             "install": []
+          }
+        },
+        {
+          "name": "zlib",
+          "url": "https://github.com/heartleo/zlib",
+          "desc": "Command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with Claude Code and Codex through agent plugins.",
+          "tags": [
+            "Agent",
+            "CLI",
+            "Claude Code",
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A terminal app for searching and downloading e-books from Z-Library, with options to send them to a Kindle or WeRead and to work with AI agents.",
+            "whyHelpful": "Find and fetch books without opening a browser, and let Claude Code or Codex do it for you.",
+            "installNeeded": true,
+            "install": [
+              "Install with brew install heartleo/tap/zlib-cli (or use the install script from the repo)",
+              "Log in with your Z-Library account as the README describes",
+              "Run zlib to search, or add the agent plugin to Claude Code"
+            ]
           }
         }
       ]
@@ -6352,6 +6458,44 @@ window.RESOURCE_DATA = {
             "whyHelpful": "Handy quick tools without accounts or sending files to a server.",
             "installNeeded": false,
             "install": []
+          }
+        },
+        {
+          "name": "blocky",
+          "url": "https://github.com/0xERR0R/blocky",
+          "desc": "Fast, lightweight DNS proxy and ad-blocker for your local network, with many features.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A small DNS server for your home or office network that blocks ads and trackers for every device.",
+            "whyHelpful": "Network-wide ad blocking and DNS control without installing anything on each device.",
+            "installNeeded": true,
+            "install": [
+              "Run it with Docker or download the binary from the releases page",
+              "Write a short config file listing upstream DNS servers and block lists",
+              "Point your router or devices at it for DNS"
+            ]
+          }
+        },
+        {
+          "name": "Home Assistant",
+          "url": "https://github.com/home-assistant/core",
+          "desc": "Open-source home automation that puts local control and privacy first.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "Open-source smart-home software that runs locally and connects thousands of devices and services.",
+            "whyHelpful": "Control and automate your home from one place, keeping your data on your own hardware.",
+            "installNeeded": true,
+            "install": [
+              "Pick an install method at home-assistant.io (Home Assistant OS, Container, etc.)",
+              "Open the web interface and finish onboarding",
+              "Add your devices and build automations"
+            ]
           }
         }
       ]
