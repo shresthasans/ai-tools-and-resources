@@ -159,6 +159,9 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[last30days-skill](https://github.com/mvanhorn/last30days-skill)**
   AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket and 15+ other sources — a social search engine for the last 30 days.
 
+- **[claude-code-templates](https://github.com/davila7/claude-code-templates)**
+  Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods.
+
 ---
 
 ## Learning & Resources
@@ -243,6 +246,12 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 
 - **[Computer Science (OSSU)](https://github.com/ossu/computer-science)**
   Path to a free self-taught education in Computer Science.
+
+- **[learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering)**
+  Harness engineering beginner tutorial, from 0 to 1.
+
+- **[Learn Accessibility (web.dev)](https://web.dev/learn/accessibility)**
+  Evergreen accessibility course and reference from web.dev to level up your web development.
 
 ---
 
@@ -582,6 +591,9 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[cutout-app](https://github.com/gserect-gif/cutout-app)**
   Free, open-source AI background remover. Offline and private; available for Windows, macOS and Linux.
 
+- **[PeakCut](https://github.com/haziqahmedqasmi/PeakCut)**
+  AI clipping for long videos and live streams. Self-hosted, bring your own AI key.
+
 ---
 
 ## Design Tools
@@ -774,6 +786,30 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 
 - **[impeccable](https://github.com/pbakaus/impeccable)**
   Design vocabulary for your coding agent — steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+
+- **[FigCraft Snapshot](https://github.com/joaosantos99/figcraft-snapshot)**
+  Browser extension: pick any element on a web page and paste it into FigCraft as editable layers, with flex and grid as auto layout.
+
+- **[Canvix](https://canvix.app/)**
+  Free, open-source graphic design tool. A community-built Canva alternative for social posts, presentations, posters and logos.
+
+- **[Shipframe](https://getshipframe.com/)**
+  App Store and Google Play screenshot generator. Pick a theme, drop in screenshots, export every required size.
+
+- **[islandcn](https://islandcn.dev/)**
+  The open-source Dynamic Island for React, installed with shadcn. Uploads, timers, calls, rides and music in one animated pill.
+
+- **[Skullet](https://skullet.lochie.me/)**
+  Smart skeleton loading states without hand-drawn placeholders or layout shift.
+
+- **[archify](https://github.com/tt-a1i/archify)**
+  Agent Skill that turns any idea, plan or codebase into an interactive diagram or one-page answer: 10 diagram types, architecture diagnosis, PR walkthroughs.
+
+- **[dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill)**
+  Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass.
+
+- **[Design Skills Matrix (Figma)](https://www.figma.com/community/file/1142203484282738794/design-skills-matrix)**
+  Figma community file: a design skills matrix template.
 
 ---
 
@@ -1118,6 +1154,33 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[Home Assistant](https://github.com/home-assistant/core)**
   Open-source home automation that puts local control and privacy first.
 
+- **[openCalory](https://github.com/NathanP278/openCalory)**
+  Free, self-hostable, offline-first calorie and macro tracker PWA with adaptive TDEE, SQLite/Turso sync and BYOK AI meal scanning.
+
+- **[Nexonic Download Manager](https://github.com/nexonic-technologies/nexonic-download-manager)**
+  Free, open-source download manager for macOS, Windows, Linux and Android. Up to 256 connections, resume, scheduler, BitTorrent and browser extensions.
+
+- **[ytm-rs](https://github.com/grapedjuice/ytm-rs)**
+  Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced lyrics, 30 themes.
+
+- **[HolyArrs](https://github.com/HolyArrs/HolyArrs)**
+  One self-hosted app for your shows, movies and music.
+
+- **[BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)**
+  Shows the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. No vendor software needed.
+
+- **[LLPlayer](https://github.com/umlx5h/LLPlayer)**
+  Media player for language learning, with dual subtitles, AI-generated subtitles, real-time translation and word lookup.
+
+- **[IPVIO Stream](https://github.com/Emrodev/IPVIO-Stream)**
+  Free, open-source IPTV player for Android TV and Fire TV. No account, no content; bring your own playlist.
+
+- **[spotifast](https://github.com/crmne/spotifast)**
+  Spotify, native and fast. Lightweight Rust app for your library, local playback and Spotify Connect on Linux, macOS and Windows.
+
+- **[mimik](https://github.com/westpoint-io/mimik)**
+  Browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots. No account, no cloud, no tracking.
+
 ---
 
 ## Meta / Lists
@@ -1184,6 +1247,21 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 
 - **[public-apis](https://github.com/public-apis/public-apis)**
   Massive curated list of free public APIs across every category — weather, finance, games, and more.
+
+- **[OpenAlternative](https://openalternative.co/alternatives)**
+  Discover top open-source alternatives to popular proprietary software tools.
+
+- **[Gaiaflix](https://www.gaiaflix.watch/)**
+  Free streaming site for movies and TV shows.
+
+- **[Yupflix](https://yupflix.org/)**
+  Library of movies, web series and anime (Hollywood, Bollywood and more) with streaming and downloads.
+
+- **[AnkerGames](https://ankergames.net/)**
+  Site for free PC game downloads.
+
+- **[CineHD](https://cinehd.vc/home)**
+  Streaming guide to discover and track movies and TV shows, with trending content and recommendations.
 
 ---
 

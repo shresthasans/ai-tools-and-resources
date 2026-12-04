@@ -1010,6 +1010,29 @@ window.RESOURCE_DATA = {
               "Ask your agent to research a topic"
             ]
           }
+        },
+        {
+          "name": "claude-code-templates",
+          "url": "https://github.com/davila7/claude-code-templates",
+          "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods.",
+          "tags": [
+            "Agent",
+            "CLI",
+            "Claude Code",
+            "Free",
+            "Open Source",
+            "Skill"
+          ],
+          "details": {
+            "whatItIs": "A big library of ready-made Claude Code add-ons (agents, commands, skills, hooks, MCP servers) you can install with a CLI.",
+            "whyHelpful": "Saves you writing Claude Code setups from scratch; browse the catalog at aitmpl.com and install what you need.",
+            "installNeeded": true,
+            "install": [
+              "Browse the catalog at aitmpl.com or the GitHub repo",
+              "Run the CLI command shown for the component you want",
+              "Restart Claude Code to use it"
+            ]
+          }
         }
       ]
     },
@@ -1428,6 +1451,42 @@ window.RESOURCE_DATA = {
             "whyHelpful": "Gives a clear, structured path to learn CS without tuition.",
             "installNeeded": false,
             "install": []
+          }
+        },
+        {
+          "name": "learn-harness-engineering",
+          "url": "https://github.com/walkinglabs/learn-harness-engineering",
+          "desc": "Harness engineering beginner tutorial, from 0 to 1.",
+          "tags": [
+            "Free",
+            "Learning",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A beginner tutorial on harness engineering, the practice of building the scaffolding around AI agents so they work reliably.",
+            "whyHelpful": "Gives a structured path from zero instead of piecing the topic together from scattered posts.",
+            "installNeeded": false,
+            "install": [
+              "Open the tutorial site or GitHub repo",
+              "Follow the lessons in order"
+            ]
+          }
+        },
+        {
+          "name": "Learn Accessibility (web.dev)",
+          "url": "https://web.dev/learn/accessibility",
+          "desc": "Evergreen accessibility course and reference from web.dev to level up your web development.",
+          "tags": [
+            "Learning"
+          ],
+          "details": {
+            "whatItIs": "A free course from Google's web.dev teaching how to make websites usable for people with disabilities.",
+            "whyHelpful": "Accessibility is easy to skip and costly to retrofit; this covers the essentials in short lessons.",
+            "installNeeded": false,
+            "install": [
+              "Open the course page",
+              "Work through the modules in order"
+            ]
           }
         }
       ]
@@ -3455,6 +3514,26 @@ window.RESOURCE_DATA = {
               "Export the cutout"
             ]
           }
+        },
+        {
+          "name": "PeakCut",
+          "url": "https://github.com/haziqahmedqasmi/PeakCut",
+          "desc": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key.",
+          "tags": [
+            "Free",
+            "Open Source",
+            "Self-Hosted"
+          ],
+          "details": {
+            "whatItIs": "A tool that turns long videos and live streams into captioned vertical clips, picking the best moments with AI.",
+            "whyHelpful": "Free, self-hosted alternative to paid clipping services; a hosted version also exists if you don't want to run it.",
+            "installNeeded": true,
+            "install": [
+              "Clone the repo and follow the README to run it",
+              "Add your own AI API key",
+              "Paste a YouTube, Twitch or Kick link to generate clips"
+            ]
+          }
         }
       ]
     },
@@ -4492,6 +4571,151 @@ window.RESOURCE_DATA = {
               "See impeccable.style or the repo README for the install command for your agent",
               "Restart your agent",
               "Use commands like polish, critique or audit on your UI"
+            ]
+          }
+        },
+        {
+          "name": "FigCraft Snapshot",
+          "url": "https://github.com/joaosantos99/figcraft-snapshot",
+          "desc": "Browser extension: pick any element on a web page and paste it into FigCraft as editable layers, with flex and grid as auto layout.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A Chrome extension that copies a web page element into Figma-style editable layers.",
+            "whyHelpful": "Skips redrawing existing web UI by hand; layout, text and SVGs stay editable.",
+            "installNeeded": true,
+            "install": [
+              "Install the extension from the Chrome Web Store",
+              "Click the extension and pick an element",
+              "Paste it into FigCraft"
+            ]
+          }
+        },
+        {
+          "name": "Canvix",
+          "url": "https://canvix.app/",
+          "desc": "Free, open-source graphic design tool. A community-built Canva alternative for social posts, presentations, posters and logos.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A free drag-and-drop design editor that runs on desktop, tablet and mobile.",
+            "whyHelpful": "A no-cost, open-source alternative to Canva for everyday graphics.",
+            "installNeeded": false,
+            "install": [
+              "Open canvix.app",
+              "Pick a template or blank canvas and start designing"
+            ]
+          }
+        },
+        {
+          "name": "Shipframe",
+          "url": "https://getshipframe.com/",
+          "desc": "App Store and Google Play screenshot generator. Pick a theme, drop in screenshots, export every required size.",
+          "tags": [
+            "Other"
+          ],
+          "details": {
+            "whatItIs": "A web tool that builds store-ready app screenshots with themes and 3D devices.",
+            "whyHelpful": "Saves hours resizing and framing screenshots. Free to try with no sign-up; Pro is a one-time $19.",
+            "installNeeded": false,
+            "install": [
+              "Open the site",
+              "Choose a theme and upload your screenshots",
+              "Export the ZIP with all sizes"
+            ]
+          }
+        },
+        {
+          "name": "islandcn",
+          "url": "https://islandcn.dev/",
+          "desc": "The open-source Dynamic Island for React, installed with shadcn. Uploads, timers, calls, rides and music in one animated pill.",
+          "tags": [
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A React component that adds an iPhone-style Dynamic Island to your web app.",
+            "whyHelpful": "Adds polished status UI (uploads, timers, music) with one shadcn install.",
+            "installNeeded": true,
+            "install": [
+              "Follow the install command on islandcn.dev (shadcn CLI)",
+              "Add the component to your React app"
+            ]
+          }
+        },
+        {
+          "name": "Skullet",
+          "url": "https://skullet.lochie.me/",
+          "desc": "Smart skeleton loading states without hand-drawn placeholders or layout shift.",
+          "tags": [
+            "Other"
+          ],
+          "details": {
+            "whatItIs": "A library that generates skeleton loading screens automatically from your real UI.",
+            "whyHelpful": "No more hand-building placeholders, and no layout jump when content loads.",
+            "installNeeded": true,
+            "install": [
+              "Follow the install steps on the site",
+              "Wrap your components to generate skeletons"
+            ]
+          }
+        },
+        {
+          "name": "archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "desc": "Agent Skill that turns any idea, plan or codebase into an interactive diagram or one-page answer: 10 diagram types, architecture diagnosis, PR walkthroughs.",
+          "tags": [
+            "Agent",
+            "Free",
+            "Open Source",
+            "Skill"
+          ],
+          "details": {
+            "whatItIs": "A skill for Claude Code, Codex, Cursor and others that produces interactive diagrams from your code or ideas.",
+            "whyHelpful": "Quickly explains or documents a codebase or plan visually.",
+            "installNeeded": true,
+            "install": [
+              "Follow the repo README to install the skill",
+              "Ask your agent to diagram a codebase or idea"
+            ]
+          }
+        },
+        {
+          "name": "dashboard-design-skill",
+          "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+          "desc": "Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass.",
+          "tags": [
+            "Claude Code",
+            "Free",
+            "Open Source",
+            "Skill"
+          ],
+          "details": {
+            "whatItIs": "A skill that teaches your AI agent good dashboard design, distilled from 127 shipped dashboards.",
+            "whyHelpful": "Better dashboards from your agent with fewer cluttered or misleading charts. Works for web and SwiftUI.",
+            "installNeeded": true,
+            "install": [
+              "Install as a Claude Code plugin per the README",
+              "Ask your agent to design or review a dashboard"
+            ]
+          }
+        },
+        {
+          "name": "Design Skills Matrix (Figma)",
+          "url": "https://www.figma.com/community/file/1142203484282738794/design-skills-matrix",
+          "desc": "Figma community file: a design skills matrix template.",
+          "tags": [
+            "Skill"
+          ],
+          "details": {
+            "whatItIs": "A Figma template for mapping and assessing design skills across a team.",
+            "whyHelpful": "Handy for career levelling and spotting skill gaps. Page could not be fetched; description from title only.",
+            "installNeeded": false,
+            "install": [
+              "Open the link and duplicate the file to your Figma drafts"
             ]
           }
         }
@@ -6497,6 +6721,184 @@ window.RESOURCE_DATA = {
               "Add your devices and build automations"
             ]
           }
+        },
+        {
+          "name": "openCalory",
+          "url": "https://github.com/NathanP278/openCalory",
+          "desc": "Free, self-hostable, offline-first calorie and macro tracker PWA with adaptive TDEE, SQLite/Turso sync and BYOK AI meal scanning.",
+          "tags": [
+            "Free",
+            "Open Source",
+            "Self-Hosted"
+          ],
+          "details": {
+            "whatItIs": "A calorie and nutrient tracker that stores data in your browser and works offline.",
+            "whyHelpful": "No subscription or account lock-in; optional AI meal photo scanning with your own key.",
+            "installNeeded": false,
+            "install": [
+              "Open the hosted app or deploy your own via the repo's Vercel button",
+              "Install it as a PWA on your phone"
+            ]
+          }
+        },
+        {
+          "name": "Nexonic Download Manager",
+          "url": "https://github.com/nexonic-technologies/nexonic-download-manager",
+          "desc": "Free, open-source download manager for macOS, Windows, Linux and Android. Up to 256 connections, resume, scheduler, BitTorrent and browser extensions.",
+          "tags": [
+            "Free",
+            "Linux",
+            "Mac",
+            "Mobile",
+            "Open Source",
+            "Windows"
+          ],
+          "details": {
+            "whatItIs": "A cross-platform download manager that also saves videos from YouTube, Instagram, TikTok and 1,000+ sites.",
+            "whyHelpful": "Faster, resumable downloads with no cost. Only download content you have rights to.",
+            "installNeeded": true,
+            "install": [
+              "Download the installer from the repo's releases page",
+              "Install the browser extension if wanted"
+            ]
+          }
+        },
+        {
+          "name": "ytm-rs",
+          "url": "https://github.com/grapedjuice/ytm-rs",
+          "desc": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced lyrics, 30 themes.",
+          "tags": [
+            "Desktop",
+            "Free",
+            "Linux",
+            "Mac",
+            "Open Source",
+            "Windows"
+          ],
+          "details": {
+            "whatItIs": "A lightweight desktop client for YouTube Music.",
+            "whyHelpful": "Uses far less memory than an Electron or browser player.",
+            "installNeeded": true,
+            "install": [
+              "Download from the repo's releases page",
+              "Sign in to YouTube Music"
+            ]
+          }
+        },
+        {
+          "name": "HolyArrs",
+          "url": "https://github.com/HolyArrs/HolyArrs",
+          "desc": "One self-hosted app for your shows, movies and music.",
+          "tags": [
+            "Free",
+            "Open Source",
+            "Self-Hosted"
+          ],
+          "details": {
+            "whatItIs": "A self-hosted media manager that combines TV, movie and music library management in one app.",
+            "whyHelpful": "Replaces running several separate apps with one.",
+            "installNeeded": true,
+            "install": [
+              "Follow the install guide at holyarrs.com or the repo (Docker)",
+              "Point it at your media library"
+            ]
+          }
+        },
+        {
+          "name": "BatteryHub",
+          "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+          "desc": "Shows the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. No vendor software needed.",
+          "tags": [
+            "Free",
+            "Open Source",
+            "Windows"
+          ],
+          "details": {
+            "whatItIs": "A small Windows tray app that shows battery levels for Logitech, Razer, SteelSeries, Corsair, HyperX, Xbox, DualSense and Bluetooth devices.",
+            "whyHelpful": "One place to check every wireless device's battery without separate vendor apps.",
+            "installNeeded": true,
+            "install": [
+              "Download the installer from the repo's releases page",
+              "Run it; it lives in the system tray"
+            ]
+          }
+        },
+        {
+          "name": "LLPlayer",
+          "url": "https://github.com/umlx5h/LLPlayer",
+          "desc": "Media player for language learning, with dual subtitles, AI-generated subtitles, real-time translation and word lookup.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A Windows video player built around subtitle features for learning languages.",
+            "whyHelpful": "Turns any video into study material.",
+            "installNeeded": true,
+            "install": [
+              "Download from llplayer.com or the repo releases",
+              "Open a video and enable dual or AI subtitles"
+            ]
+          }
+        },
+        {
+          "name": "IPVIO Stream",
+          "url": "https://github.com/Emrodev/IPVIO-Stream",
+          "desc": "Free, open-source IPTV player for Android TV and Fire TV. No account, no content; bring your own playlist.",
+          "tags": [
+            "Free",
+            "Mobile",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A TV-remote-friendly player for IPTV playlists you supply yourself.",
+            "whyHelpful": "Ad-free player with TV guide, profiles and ratings. Only use playlists you are licensed to use.",
+            "installNeeded": true,
+            "install": [
+              "Install the APK from the repo's releases page",
+              "Add your own playlist (M3U, Xtream or Stalker)"
+            ]
+          }
+        },
+        {
+          "name": "spotifast",
+          "url": "https://github.com/crmne/spotifast",
+          "desc": "Spotify, native and fast. Lightweight Rust app for your library, local playback and Spotify Connect on Linux, macOS and Windows.",
+          "tags": [
+            "Free",
+            "Linux",
+            "Mac",
+            "Open Source",
+            "Windows"
+          ],
+          "details": {
+            "whatItIs": "A lightweight native Spotify client.",
+            "whyHelpful": "Faster and lighter than the official desktop app.",
+            "installNeeded": true,
+            "install": [
+              "Download from spotifast.rocks",
+              "Sign in with your Spotify account"
+            ]
+          }
+        },
+        {
+          "name": "mimik",
+          "url": "https://github.com/westpoint-io/mimik",
+          "desc": "Browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots. No account, no cloud, no tracking.",
+          "tags": [
+            "Desktop",
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A recorder that captures a browser workflow into an editable guide.",
+            "whyHelpful": "Fast how-to docs and training guides without cloud services.",
+            "installNeeded": true,
+            "install": [
+              "Install the browser extension or desktop app from the repo",
+              "Click record, do the task, then edit and export"
+            ]
+          }
         }
       ]
     },
@@ -6811,6 +7213,90 @@ window.RESOURCE_DATA = {
             "whyHelpful": "Saves time searching for a data source when building a project — just pick one from the list instead of searching the web.",
             "installNeeded": false,
             "install": []
+          }
+        },
+        {
+          "name": "OpenAlternative",
+          "url": "https://openalternative.co/alternatives",
+          "desc": "Discover top open-source alternatives to popular proprietary software tools.",
+          "tags": [
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A directory of open-source replacements for well-known paid software.",
+            "whyHelpful": "Quick way to find a free, self-hostable alternative.",
+            "installNeeded": false,
+            "install": [
+              "Open the site and search for the tool you want to replace"
+            ]
+          }
+        },
+        {
+          "name": "Gaiaflix",
+          "url": "https://www.gaiaflix.watch/",
+          "desc": "Free streaming site for movies and TV shows.",
+          "tags": [
+            "Free"
+          ],
+          "details": {
+            "whatItIs": "A website for watching movies and TV shows online for free.",
+            "whyHelpful": "Quick free viewing with no subscription. Unofficial site, so availability and legality vary by region.",
+            "installNeeded": false,
+            "install": [
+              "Open the site",
+              "Search for a title and press play"
+            ]
+          }
+        },
+        {
+          "name": "Yupflix",
+          "url": "https://yupflix.org/",
+          "desc": "Library of movies, web series and anime (Hollywood, Bollywood and more) with streaming and downloads.",
+          "tags": [
+            "Other"
+          ],
+          "details": {
+            "whatItIs": "A streaming and download site for movies, web series and anime.",
+            "whyHelpful": "Wide catalog in one place. Unofficial site, so availability and legality vary by region.",
+            "installNeeded": false,
+            "install": [
+              "Open the site",
+              "Search or browse and stream or download"
+            ]
+          }
+        },
+        {
+          "name": "AnkerGames",
+          "url": "https://ankergames.net/",
+          "desc": "Site for free PC game downloads.",
+          "tags": [
+            "Free"
+          ],
+          "details": {
+            "whatItIs": "A site listing PC games to download (page was behind a bot check, so description is from the site's known purpose).",
+            "whyHelpful": "Free game access. Unofficial downloads carry malware and legal risk; verify files before running.",
+            "installNeeded": false,
+            "install": [
+              "Open the site",
+              "Find a game and follow its download steps"
+            ]
+          }
+        },
+        {
+          "name": "CineHD",
+          "url": "https://cinehd.vc/home",
+          "desc": "Streaming guide to discover and track movies and TV shows, with trending content and recommendations.",
+          "tags": [
+            "Other"
+          ],
+          "details": {
+            "whatItIs": "A site for finding movies and shows and seeing where to watch them.",
+            "whyHelpful": "Helps pick what to watch next.",
+            "installNeeded": false,
+            "install": [
+              "Open the site",
+              "Browse trending or search a title"
+            ]
           }
         }
       ]
