@@ -485,6 +485,9 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[VibeVoice](https://github.com/microsoft/VibeVoice)**
   Microsoft's open-source frontier voice AI — long-form text-to-speech and speech recognition models.
 
+- **[Voicebox](https://github.com/jamiepine/voicebox)**
+  The open-source AI voice studio. Clone, dictate, create.
+
 ---
 
 ## AI Creative Tools
@@ -810,6 +813,12 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 
 - **[Design Skills Matrix (Figma)](https://www.figma.com/community/file/1142203484282738794/design-skills-matrix)**
   Figma community file: a design skills matrix template.
+
+- **[Doory](https://github.com/shaongitbd/doory)**
+  Open-source Canva alternative for making graphics and designs.
+
+- **[diagram-design](https://github.com/cathrynlavery/diagram-design)**
+  Editorial diagram design skill for Claude Code, Codex, Cursor and more. 54 diagram types as self-contained HTML + SVG, no Mermaid slop.
 
 ---
 
@@ -1181,6 +1190,18 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 - **[mimik](https://github.com/westpoint-io/mimik)**
   Browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots. No account, no cloud, no tracking.
 
+- **[SongRec](https://github.com/marin-m/songrec)**
+  Open-source Shazam client for Linux, written in Rust.
+
+- **[Jan](https://github.com/janhq/jan)**
+  Open-source ChatGPT alternative that runs 100% offline on your computer.
+
+- **[Jellykit](https://jellykit.site/)**
+  540+ free online tools for PDFs, images, video, design, code and data. No sign-up, no upload; everything runs in your browser.
+
+- **[Opentune](https://github.com/justshivv/Opentune)**
+  Free, open-source Android music app with no ads, synced lyrics, background playback and custom themes.
+
 ---
 
 ## Meta / Lists
@@ -1262,6 +1283,9 @@ A curated list of useful AI tools, Claude Code resources, agent frameworks, and 
 
 - **[CineHD](https://cinehd.vc/home)**
   Streaming guide to discover and track movies and TV shows, with trending content and recommendations.
+
+- **[TrelMovies](https://trelmovies.online/)**
+  Free site to stream and download HD movies and TV series, with trailers and cast profiles.
 
 ---
 

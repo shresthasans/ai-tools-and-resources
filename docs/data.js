@@ -2869,6 +2869,25 @@ window.RESOURCE_DATA = {
               "Run the demo to generate speech"
             ]
           }
+        },
+        {
+          "name": "Voicebox",
+          "url": "https://github.com/jamiepine/voicebox",
+          "desc": "The open-source AI voice studio. Clone, dictate, create.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A desktop app for cloning voices, dictating, and generating speech with AI, all open source.",
+            "whyHelpful": "Local, open alternative to paid voice tools like ElevenLabs.",
+            "installNeeded": true,
+            "install": [
+              "Download from voicebox.sh or the GitHub releases",
+              "Install and open the app",
+              "Record or import a voice sample to start"
+            ]
+          }
         }
       ]
     },
@@ -4716,6 +4735,45 @@ window.RESOURCE_DATA = {
             "installNeeded": false,
             "install": [
               "Open the link and duplicate the file to your Figma drafts"
+            ]
+          }
+        },
+        {
+          "name": "Doory",
+          "url": "https://github.com/shaongitbd/doory",
+          "desc": "Open-source Canva alternative for making graphics and designs.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "An open-source design tool for making social posts, posters and graphics, like a free Canva.",
+            "whyHelpful": "No subscription; you can self-host it or try it at doory.art.",
+            "installNeeded": false,
+            "install": [
+              "Open doory.art",
+              "Pick a template or blank canvas and start designing"
+            ]
+          }
+        },
+        {
+          "name": "diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "desc": "Editorial diagram design skill for Claude Code, Codex, Cursor and more. 54 diagram types as self-contained HTML + SVG, no Mermaid slop.",
+          "tags": [
+            "Claude Code",
+            "Free",
+            "Open Source",
+            "Skill"
+          ],
+          "details": {
+            "whatItIs": "A skill for AI coding agents that draws polished diagrams (54 types) as clean HTML and SVG.",
+            "whyHelpful": "Gets presentable architecture and flow diagrams without Mermaid's generic look.",
+            "installNeeded": true,
+            "install": [
+              "Clone the repo or follow its README to add the skill",
+              "Restart Claude Code",
+              "Ask your agent to draw a diagram"
             ]
           }
         }
@@ -6899,6 +6957,80 @@ window.RESOURCE_DATA = {
               "Click record, do the task, then edit and export"
             ]
           }
+        },
+        {
+          "name": "SongRec",
+          "url": "https://github.com/marin-m/songrec",
+          "desc": "Open-source Shazam client for Linux, written in Rust.",
+          "tags": [
+            "Free",
+            "Linux",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "An open-source app that identifies songs playing around you, like Shazam, for Linux.",
+            "whyHelpful": "Shazam-style recognition without a proprietary app.",
+            "installNeeded": true,
+            "install": [
+              "Install via your Linux package manager or see the GitHub README",
+              "Open SongRec and let it listen"
+            ]
+          }
+        },
+        {
+          "name": "Jan",
+          "url": "https://github.com/janhq/jan",
+          "desc": "Open-source ChatGPT alternative that runs 100% offline on your computer.",
+          "tags": [
+            "Free",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A desktop app that runs AI chat models fully offline on your own computer.",
+            "whyHelpful": "Private ChatGPT-style assistant; your chats never leave your machine.",
+            "installNeeded": true,
+            "install": [
+              "Download from jan.ai",
+              "Install and open Jan",
+              "Pick a model to download and start chatting"
+            ]
+          }
+        },
+        {
+          "name": "Jellykit",
+          "url": "https://jellykit.site/",
+          "desc": "540+ free online tools for PDFs, images, video, design, code and data. No sign-up, no upload; everything runs in your browser.",
+          "tags": [
+            "Free"
+          ],
+          "details": {
+            "whatItIs": "A website with 540+ free tools for PDFs, images, video, code and more that run in your browser.",
+            "whyHelpful": "Quick conversions and edits with no sign-up and no file uploads.",
+            "installNeeded": false,
+            "install": [
+              "Open jellykit.site",
+              "Search for the tool you need and use it"
+            ]
+          }
+        },
+        {
+          "name": "Opentune",
+          "url": "https://github.com/justshivv/Opentune",
+          "desc": "Free, open-source Android music app with no ads, synced lyrics, background playback and custom themes.",
+          "tags": [
+            "Free",
+            "Mobile",
+            "Open Source"
+          ],
+          "details": {
+            "whatItIs": "A free, open-source music player app for Android with synced lyrics and no ads.",
+            "whyHelpful": "Ad-free listening with background playback and themes.",
+            "installNeeded": true,
+            "install": [
+              "Download the APK from the GitHub releases",
+              "Install it on your Android phone"
+            ]
+          }
         }
       ]
     },
@@ -7292,6 +7424,23 @@ window.RESOURCE_DATA = {
           "details": {
             "whatItIs": "A site for finding movies and shows and seeing where to watch them.",
             "whyHelpful": "Helps pick what to watch next.",
+            "installNeeded": false,
+            "install": [
+              "Open the site",
+              "Browse trending or search a title"
+            ]
+          }
+        },
+        {
+          "name": "TrelMovies",
+          "url": "https://trelmovies.online/",
+          "desc": "Free site to stream and download HD movies and TV series, with trailers and cast profiles.",
+          "tags": [
+            "Free"
+          ],
+          "details": {
+            "whatItIs": "A website to stream and download movies and TV series in HD.",
+            "whyHelpful": "Browse trending titles, trailers and cast info in one place.",
             "installNeeded": false,
             "install": [
               "Open the site",
